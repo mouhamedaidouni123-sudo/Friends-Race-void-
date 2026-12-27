@@ -1,0 +1,14 @@
+{
+  "name": "scorpion-desert-racing-multiplayer",
+  "version": "2.0.0",
+  "description": "سباق العقرب الصحراوي ثلاثي الأبعاد - خادم اللعب الجماعي باستخدام Express و Socket.io",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.2"
+  }
+}
